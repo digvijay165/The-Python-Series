@@ -109,8 +109,8 @@ python app.py
 | | Series | What's inside |
 |---|---|---|
 | 🐍 | **The Python Series** | You are here |
-| ⚙️ | [The C++ Series](https://github.com/digvijay165/the-cpp-series) | 24 programs from ten assignments: loops to classes, files and the STL |
-| ☕ | [The Java Series](https://github.com/digvijay165/the-java-series) | Systems built from scratch in plain Java, starting with a Redis-compatible server |
+| ⚙️ | [The C++ Series](https://github.com/digvijay165/The-CPP-Series) | 24 programs from ten assignments: loops to classes, files and the STL |
+| ☕ | [The Java Series](https://github.com/digvijay165/The-Java-Series) | Systems built from scratch in plain Java, starting with a Redis-compatible server |
 
 ---
 
