@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="The Python Series">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3776AB"/>
+      <stop offset="1" stop-color="#FFD43B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#3776AB" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#3776AB" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.06"/>
+    </pattern>
+    <style>
+      .tag { font: 700 15px Consolas, 'SF Mono', Menlo, monospace; letter-spacing: 3px; fill: #FFD43B; }
+      .title { font: 800 68px 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; fill: #f0f6fc; }
+      .sub { font: 400 21px 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; fill: #9da7b3; }
+      .num { font: 800 34px 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; fill: #f0f6fc; }
+      .lbl { font: 500 15px 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; fill: #7d8590; letter-spacing: 1px; }
+      .code { font: 500 19px Consolas, 'SF Mono', Menlo, monospace; fill: #c9d1d9; }
+      .win { font: 500 13px Consolas, 'SF Mono', Menlo, monospace; fill: #7d8590; }
+    </style>
+  </defs>
+  <clipPath id="card"><rect width="1280" height="360" rx="24"/></clipPath>
+  <g clip-path="url(#card)">
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <rect width="1280" height="360" rx="24" fill="url(#dots)"/>
+  <rect width="1280" height="360" rx="24" fill="url(#glow)"/>
+  <rect x="0" y="0" width="1280" height="6" fill="url(#accent)"/>
+  </g>
+
+  <g transform="translate(64,78)">
+    <rect x="0" y="-22" width="112" height="34" rx="17" fill="#3776AB" fill-opacity="0.18" stroke="#3776AB" stroke-opacity="0.6"/>
+    <text x="17" y="1" class="tag">PYTHON</text>
+  </g>
+  <text x="62" y="170" class="title">The Python Series</text>
+  <rect x="64" y="190" width="120" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="64" y="232" class="sub">Nine projects, from first programs to web apps, databases, vision and automation</text>
+  <g transform="translate(64,292)"><text x="0" y="0" class="num">9</text><text x="0" y="26" class="lbl">projects</text><text x="170" y="0" class="num">61</text><text x="170" y="26" class="lbl">Python files</text><text x="340" y="0" class="num">10+</text><text x="340" y="26" class="lbl">libraries</text></g>
+
+  <g transform="translate(900,92)">
+    <rect x="0" y="0" width="316" height="176" rx="14" fill="#0d1117" stroke="#30363d"/>
+    <circle cx="22" cy="20" r="6" fill="#ff5f56"/>
+    <circle cx="42" cy="20" r="6" fill="#ffbd2e"/>
+    <circle cx="62" cy="20" r="6" fill="#27c93f"/>
+    <text x="296" y="25" text-anchor="end" class="win">python</text>
+    <line x1="0" y1="40" x2="316" y2="40" stroke="#30363d"/>
+    <g transform="translate(22,76)"><text x="0" y="0" class="code" xml:space="preserve">def series():</text><text x="0" y="30" class="code" xml:space="preserve">    for p in projects:</text><text x="0" y="60" class="code" xml:space="preserve">        yield build(p)</text></g>
+  </g>
+</svg>
